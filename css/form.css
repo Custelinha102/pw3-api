@@ -1,0 +1,175 @@
+body{
+    background:#E2E8F0;
+    font-family:'Segoe UI',sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width:900px;
+    height:520px;
+    background:white;
+    border-radius:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.1);
+    display:flex;
+    overflow:hidden;
+}
+
+.form-area{
+    width:50%;
+    padding:60px;
+}
+
+.title{
+    text-align:center;
+    font-size:28px;
+    color:#D9A7EB;
+    margin-bottom:40px;
+}
+
+.input-group{
+    display:flex;
+    align-items:center;
+    border-bottom:1px solid #333;
+    margin-bottom:25px;
+    padding-bottom:8px;
+}
+
+.input-group svg{
+    width:18px;
+    height:18px;
+    margin-right:10px;
+    stroke:#D9A7EB;
+}
+
+.input-group input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:14px;
+}
+
+textarea{
+    width:100%;
+    height:90px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    padding:10px;
+    margin-top:10px;
+    resize:none;
+}
+
+button{
+    margin-top:25px;
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:2px solid #D9A7EB;
+    background:white;
+    color:#D9A7EB;
+    font-weight:600;
+    letter-spacing:2px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#D9A7EB;
+    color:white;
+}
+
+.side-area{
+    display: flex;
+    flex-direction: column;
+    width:50%;
+    background:#D9A7EB;
+    align-items:center;
+    justify-content:center;
+}
+
+.side-area h3{
+    color:white;
+    font-size:32px;
+    letter-spacing:2px;
+}
+.inputTarefa{
+    width: 200px;
+    height: 35px;
+}
+
+.botaoCriar{
+    width: 200px;
+}
+
+.tarefa{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-top:10px;
+padding:10px;
+border:1px solid #eee;
+border-radius:8px;
+background:#fafafa;
+}
+
+.inputTarefa{
+padding:8px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.botaoCriar{
+padding:8px 15px;
+background:#D9A7EB;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.botaoExcluir{
+background:#D9A7EB;;
+color:white;
+border:none;
+padding:6px 10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.centralizar{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.imagemT{
+    width: 100px;
+    height: 100px;
+}
+
+a.botao-link{
+    margin-top:25px;
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:2px solid #D9A7EB;
+    background:white;
+    color:#D9A7EB;
+    font-weight:600;
+    letter-spacing:2px;
+    cursor:pointer;
+    transition:0.3s;
+    text-align:center;
+    text-decoration:none;
+    display:block;
+}
+
+a.botao-link:hover{
+    background:#D9A7EB;
+    color:white;
+}
